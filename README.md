@@ -13,7 +13,7 @@ A web and mobile system that lets students book library seats and check in with 
 | Exp | Topic | Location | Tag |
 |---|---|---|---|
 | 1 | Process model selection | [docs/exp1-process-model.md](docs/exp1-process-model.md), [decision matrix](docs/exp1-decision-matrix.xlsx) | `exp1-final` |
-| 2 | WBS and estimation | `docs/exp2-wbs/` | `exp2-final` |
+| 2 | WBS and estimation | [docs/exp2-wbs/exp2-wbs.md](docs/exp2-wbs/exp2-wbs.md), [estimation](docs/exp2-wbs/estimation.xlsx), [plan](docs/exp2-wbs/library-seat-reservation.pod) | `exp2-final` |
 | 3 | ER diagram | `docs/exp3-erd/` | `exp3-final` |
 | 4 | Data flow diagrams | `docs/exp4-dfd/` | `exp4-final` |
 | 5 | State and activity diagrams | `docs/exp5-behaviour/` | `exp5-final` |
