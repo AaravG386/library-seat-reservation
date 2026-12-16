@@ -6,6 +6,8 @@ A web and mobile system that lets students book library seats and check in with 
 
 **Team:** Aarav Gupta, 24BCE0163. All four roles (product owner, architect, quality lead, Scrum master).
 
+**Scrum board:** https://github.com/users/AaravG386/projects/1 (product backlog = issues #1–#14)
+
 ## Experiments
 
 | Exp | Topic | Location | Tag |

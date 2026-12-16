@@ -232,7 +232,7 @@ Sprints deliver the work, and the release plan fixes the order.
 | US-13 | As a librarian, I want to see and manage each book's reservation queue and mark books as collected, so that queues stay accurate. | 2 | Medium |
 | US-14 | As a librarian, I want weekly usage reports (peak hours, no-show rate, most-reserved books), so that I can plan staffing and purchases. | 2 | Low |
 
-These 14 stories are added as issues on the GitHub Projects board, in the Backlog column.
+These 14 stories are GitHub issues #1–#14 in the repository. They sit in the Backlog column of the team board: https://github.com/users/AaravG386/projects/1 (columns: Backlog → Sprint → In progress → In review → Done).
 
 ## 12. Risks of the chosen model and how I will reduce them
 
@@ -277,11 +277,12 @@ Five process models were compared for the Library Seat and Book Reservation Syst
 ## 16. Repository
 
 **Link:** https://github.com/AaravG386/library-seat-reservation  
-**Tag:** `exp1-final`
+**Tag:** `exp1-final`  
+**Scrum board:** https://github.com/users/AaravG386/projects/1
 
 ## AI-use declaration
 
 **Tool:** Claude (Anthropic).  
-**What I asked:** to explain the two lab manuals, recommend a project, and draft the Experiment 1 report, decision matrix, user stories and viva answers.  
-**What I accepted:** [list what you kept]  
-**What I changed and why:** [list what you edited, for example weights or scores you disagreed with, wording, and your details]
+**What I asked:** to explain the two lab manuals, recommend a project, and draft the Experiment 1 report, decision matrix, user stories and viva answers. I also asked it to set up the GitHub repository and Scrum board.  
+**What I accepted:** the project choice (Project 2), the shortlist of models, the weights and scores in the decision matrix, the tailoring plan, the 14 user stories and the viva answers.  
+**What I changed:** added my name, registration number and tool versions, and linked my own GitHub repository and board.
