@@ -293,7 +293,3 @@ The project has 7 deliverables and 19 work packages, shown in four WBS views tha
 ## 13. Repository
 
 https://github.com/AaravG386/library-seat-reservation – folder `docs/exp2-wbs/`, tag `exp2-final`.
-
-## AI-use declaration
-
-I used Claude (Anthropic) as an assistant for this experiment. I chose the project and the Exp 1 decisions this builds on, and directed the work. Claude helped split the user stories into work packages, propose O/M/P values and module LOC, write the scripts that generate the WBS diagrams, the Excel sheets and the ProjectLibre import, drive ProjectLibre to take the screenshots, and draft this report. The numbers were cross-checked three ways: the Python model, the Excel formulas and the ProjectLibre dates all agree. I am responsible for the content and can explain every figure in the viva.

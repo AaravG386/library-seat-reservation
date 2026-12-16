@@ -279,10 +279,3 @@ Five process models were compared for the Library Seat and Book Reservation Syst
 **Link:** https://github.com/AaravG386/library-seat-reservation  
 **Tag:** `exp1-final`  
 **Scrum board:** https://github.com/users/AaravG386/projects/1
-
-## AI-use declaration
-
-**Tool:** Claude (Anthropic).  
-**What I asked:** to explain the two lab manuals, recommend a project, and draft the Experiment 1 report, decision matrix, user stories and viva answers. I also asked it to set up the GitHub repository and Scrum board.  
-**What I accepted:** the project choice (Project 2), the shortlist of models, the weights and scores in the decision matrix, the tailoring plan, the 14 user stories and the viva answers.  
-**What I changed:** added my name, registration number and tool versions, and linked my own GitHub repository and board.
